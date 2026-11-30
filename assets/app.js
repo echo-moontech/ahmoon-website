@@ -1198,7 +1198,7 @@
                 },
                 vos: {
                     title: 'VOS (D-90) - Vinyltris(methylethylketoxime)silane',
-                    image: 'images/vos.png',
+                    image: 'images/vos.webp',
                     content: function(l) { return window.generateModalContent('vos', l); }
                 },
                 hdtms: {
