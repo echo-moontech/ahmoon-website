@@ -228,7 +228,7 @@
                 emailLabel: "Email",
                 phoneLabel: "Phone / WhatsApp",
                 addressLabel: "Address",
-                addressValue: "Bengbu City, Anhui Province, China",
+                addressValue: "Room 449, Building 3, Industrial Park, 1151 Yanan South Road, Bengshan District, Bengbu, Anhui, China",
                 // Footer
                 footerCompany: "Anhui Moon Technology Co., Ltd.",
                 footerDesc: "Professional manufacturer of silicone oil, silicone rubber, platinum catalyst and silicone intermediates. OEM & ODM services available.",
@@ -454,7 +454,7 @@
                 emailLabel: "电子邮件",
                 phoneLabel: "电话 / WhatsApp",
                 addressLabel: "地址",
-                addressValue: "中国安徽省蚌埠市",
+                addressValue: "中国安徽省蚌埠市蚌山区延安南路1151号产业园3栋449室",
                 // Footer
                 footerCompany: "安徽幕蒽科技有限公司",
                 footerDesc: "硅油、硅橡胶、铂催化剂和有机硅中间体的专业制造商。提供OEM和ODM服务。",
@@ -699,7 +699,7 @@
                 emailLabel: "Correo Electrónico",
                 phoneLabel: "Teléfono / WhatsApp",
                 addressLabel: "Dirección",
-                addressValue: "Ciudad de Bengbu, Provincia de Anhui, China",
+                addressValue: "Sala 449, Edificio 3, Parque Industrial, 1151 Yanan South Road, Distrito Bengshan, Bengbu, Anhui, China",
                 // Footer
                 footerCompany: "Anhui Moon Technology Co., Ltd.",
                 footerDesc: "Fabricante profesional de aceite de silicona, caucho de silicona, catalizador de platino e intermedios de silicona. Servicios OEM y ODM disponibles.",
